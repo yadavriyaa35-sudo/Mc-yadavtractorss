@@ -1,2 +1,0 @@
-# Mc-yadavtractorss
-Mc yadavtractors 
