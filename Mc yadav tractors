@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M/S MC यादव ट्रैक्टर्स | अधिकृत डीलर: ACE ट्रैक्टर्स, भोगांव मैनपुरी</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Devanagari"', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif']
+          },
+          colors: {
+            farmDark: '#052e16',
+            farmDeep: '#064e3b',
+            farmMain: '#15803d',
+            farmBright: '#16a34a',
+            farmSoft: '#f0fdf4'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      background-color: #f0fdf4;
+    }
+    .hero-green-bg {
+      background: linear-gradient(135deg, #052e16 0%, #14532d 55%, #064e3b 100%);
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+  <!-- ऊपर की जानकारी पट्टी -->
+  <div class="bg-farmDark text-emerald-50 text-xs sm:text-sm py-2 px-4 border-b border-emerald-900">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-lime-400 animate-pulse"></span>
+        <span>अधिकृत डीलर: <strong>ACE ट्रैक्टर्स</strong> | बिक्री • सर्विस • स्पेयर पार्ट्स</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <span>एन.डी. कॉलेज के सामने, जी.टी. रोड, भोगांव, मैनपुरी</span>
+        <a href="tel:+919411250972" class="text-amber-300 font-bold hover:underline">+91 9411250972</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- नेविगेशन बार -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur shadow-sm border-b border-emerald-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="bg-farmMain text-white font-extrabold px-3 py-1.5 rounded-lg text-base sm:text-lg tracking-tight shadow-sm">
+          MC यादव
+        </div>
+        <div>
+          <h1 class="text-base sm:text-xl font-extrabold text-farmDark leading-tight">M/S MC यादव ट्रैक्टर्स</h1>
+          <p class="text-[11px] sm:text-xs text-emerald-700 font-semibold">डीलर: श्री सत्यपाल सिंह • भोगांव (मैनपुरी)</p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-bold text-slate-700">
+        <a href="#products" class="hover:text-farmMain transition">ट्रैक्टर व कृषि यंत्र</a>
+        <a href="#gallery" class="hover:text-farmMain transition">शोरूम गैलरी</a>
+        <a href="#enquiry" class="hover:text-farmMain transition">संपर्क करें</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/919411250972?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20MC%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%B8%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0/%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+           target="_blank"
+           class="inline-flex items-center gap-1.5 bg-farmBright hover:bg-green-700 text-white text-xs sm:text-sm font-bold px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full shadow transition">
+          <span>व्हाट्सऐप करें</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- मुख्य परिचय (Hero Section) -->
+  <section id="home" class="hero-green-bg text-white py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-emerald-400/25 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-lime-300">
+          <span>अधिकृत डीलर: ACE ट्रैक्टर्स, मल्किट कंबाइन हार्वेस्टर और अश्व शक्ति रोटावेटर</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+          M/S MC यादव ट्रैक्टर्स
+          <span class="block text-lime-300 mt-1">ताकत, भरोसा और समृद्ध खेती</span>
+        </h2>
+        <p class="text-emerald-50/90 text-sm sm:text-base max-w-2xl leading-relaxed">
+          किसान भाइयों की हर खेती की जरूरत के लिए दमदार <strong>ACE ट्रैक्टर</strong>, आधुनिक <strong>मल्किट कंबाइन हार्वेस्टर</strong> और मजबूत <strong>अश्व शक्ति रोटावेटर</strong> एक ही छत के नीचे उपलब्ध हैं।
+        </p>
+
+        <div class="bg-white/10 backdrop-blur-sm border border-emerald-300/20 rounded-2xl p-4 sm:p-5 grid sm:grid-cols-2 gap-4 text-sm">
+          <div>
+            <p class="text-emerald-200 text-xs">डीलर का नाम</p>
+            <p class="font-bold text-white text-base mt-0.5">श्री सत्यपाल सिंह (Mr. Satyapal Singh)</p>
+            <a href="tel:+919411250972" class="inline-block text-amber-300 font-bold mt-1 hover:underline">+91 9411250972</a>
+          </div>
+          <div>
+            <p class="text-emerald-200 text-xs">शोरूम का पता</p>
+            <p class="font-semibold text-white mt-0.5">एन.डी. कॉलेज के सामने, जी.टी. रोड, भोगांव, मैनपुरी</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#products" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold px-6 py-3 rounded-xl shadow-lg transition text-sm sm:text-base">
+            मॉडल व मुख्य जानकारी देखें
+          </a>
+          <a href="#enquiry" class="bg-farmBright hover:bg-green-700 text-white font-bold px-6 py-3 rounded-xl shadow-lg transition text-sm sm:text-base">
+            सीधे संपर्क करें
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden shadow-2xl border-2 border-emerald-300/30 bg-emerald-950">
+          <img id="heroImg" src="" alt="M/S MC यादव ट्रैक्टर्स शोरूम भोगांव" class="w-full h-72 sm:h-80 object-cover" />
+          <div class="p-4 bg-farmDark">
+            <p class="font-bold text-white text-sm sm:text-base">M/S MC यादव ट्रैक्टर्स शोरूम</p>
+            <p class="text-xs text-emerald-200 mt-0.5">एन.डी. कॉलेज के सामने, जी.टी. रोड, भोगांव, मैनपुरी</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 अलग-अलग कॉलम: ट्रैक्टर | मल्किट हार्वेस्टर | रोटावेटर -->
+  <section id="products" class="py-14 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8 text-center">
+      <span class="text-xs font-extrabold text-farmMain bg-emerald-100 border border-emerald-200 px-3.5 py-1 rounded-full">हमारे प्रमुख उत्पाद</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-farmDark mt-2">
+        ट्रैक्टर्स, मल्किट हार्वेस्टर और रोटावेटर
+      </h2>
+      <p class="text-slate-700 text-sm sm:text-base mt-1">
+        तीनों श्रेणियों की मुख्य जानकारी अलग-अलग कॉलम में दी गई है। पूरी जानकारी व कीमत के लिए संपर्क करें।
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+
+      <!-- कॉलम 1: ACE ट्रैक्टर -->
+      <div class="bg-white rounded-3xl border-2 border-emerald-300 shadow-lg overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="bg-gradient-to-r from-farmDark to-farmMain text-white p-5">
+            <span class="text-xs font-bold bg-black/25 px-3 py-1 rounded-full text-lime-200">कॉलम 1 • ACE ट्रैक्टर्स</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold mt-2">ACE ट्रैक्टर रेंज</h3>
+            <p class="text-xs text-emerald-100 mt-1">मजबूत इंजन और कम डीजल खपत वाले भरोसेमंद ट्रैक्टर</p>
+          </div>
+
+          <div class="p-5 space-y-4">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
+              <div class="flex items-center justify-between">
+                <h4 class="text-base font-extrabold text-farmDark">1. ACE वीर 20 (VEER 20)</h4>
+                <span class="text-xs font-bold bg-emerald-200 text-farmDark px-2.5 py-0.5 rounded-full">20 HP श्रेणी</span>
+              </div>
+              <ul class="mt-2.5 space-y-1 text-xs sm:text-sm text-slate-700 list-disc list-inside">
+                <li><strong>इंजन:</strong> 863.5 cc, सिंगल सिलेंडर वाटर कूल्ड</li>
+                <li><strong>गियर:</strong> 6 फॉरवर्ड + 3 रिवर्स (स्लाइडिंग मेश)</li>
+                <li><strong>लिफ्ट क्षमता:</strong> 600 किग्रा • <strong>ब्रेक:</strong> डिस्क ब्रेक</li>
+                <li><strong>अन्य सुविधाएं:</strong> डिजिटल क्लस्टर, यू.एस.बी. मोबाइल चार्जर</li>
+              </ul>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
+              <div class="flex items-center justify-between">
+                <h4 class="text-base font-extrabold text-farmDark">2. ACE चेतक DI 65 (CHETAK DI 65)</h4>
+                <span class="text-xs font-bold bg-emerald-200 text-farmDark px-2.5 py-0.5 rounded-full">50 HP</span>
+              </div>
+              <ul class="mt-2.5 space-y-1 text-xs sm:text-sm text-slate-700 list-disc list-inside">
+                <li><strong>इंजन:</strong> 4 सिलेंडर हैवी ड्यूटी (4088 cc)</li>
+                <li><strong>गियर व क्लच:</strong> 8 फॉरवर्ड + 2 रिवर्स, ड्यूल क्लच</li>
+                <li><strong>लिफ्ट क्षमता:</strong> 2000 किग्रा • <strong>स्टीयरिंग:</strong> पावर स्टीयरिंग</li>
+                <li><strong>ब्रेक:</strong> तेल में डूबे हुए डिस्क ब्रेक, 65 लीटर टैंक</li>
+              </ul>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
+              <div class="flex items-center justify-between">
+                <h4 class="text-base font-extrabold text-farmDark">3. ACE DI-550 NG</h4>
+                <span class="text-xs font-bold bg-emerald-200 text-farmDark px-2.5 py-0.5 rounded-full">50 HP</span>
+              </div>
+              <ul class="mt-2.5 space-y-1 text-xs sm:text-sm text-slate-700 list-disc list-inside">
+                <li><strong>इंजन:</strong> 3 सिलेंडर शक्तिशाली इंजन (3065 cc)</li>
+                <li><strong>गियर:</strong> 8 फॉरवर्ड + 2 रिवर्स</li>
+                <li><strong>लिफ्ट क्षमता:</strong> 1800 किग्रा • <strong>स्टीयरिंग:</strong> पावर स्टीयरिंग</li>
+                <li><strong>खासियत:</strong> 2100 RPM पर अधिक टॉर्क व बेहतरीन ईंधन बचत</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 pt-0">
+          <div class="rounded-2xl bg-amber-50 border border-amber-300 p-3.5 text-center space-y-2.5">
+            <p class="text-xs sm:text-sm font-bold text-slate-800">
+              बाकी तकनीकी जानकारी और कीमत जानने के लिए संपर्क करें:
+            </p>
+            <div class="flex flex-wrap gap-2 justify-center">
+              <a href="tel:+919411250972" class="bg-farmDark hover:bg-emerald-900 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                कॉल करें: 9411250972
+              </a>
+              <a href="https://wa.me/919411250972?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20ACE%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%80%E0%A4%AE%E0%A4%A4%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+                 target="_blank"
+                 class="bg-farmBright hover:bg-green-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                व्हाट्सऐप पर संपर्क करें
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- कॉलम 2: मल्किट कंबाइन हार्वेस्टर -->
+      <div class="bg-white rounded-3xl border-2 border-emerald-300 shadow-lg overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="bg-gradient-to-r from-emerald-900 to-farmMain text-white p-5">
+            <span class="text-xs font-bold bg-black/25 px-3 py-1 rounded-full text-lime-200">कॉलम 2 • मल्किट हार्वेस्टर</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold mt-2">MALKIT कंबाइन हार्वेस्टर</h3>
+            <p class="text-xs text-emerald-100 mt-1">गेहूँ, धान, मक्का और चारा कटाई के आधुनिक हार्वेस्टर</p>
+          </div>
+
+          <div class="p-5 space-y-3.5">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-3.5">
+              <h4 class="text-sm sm:text-base font-extrabold text-farmDark">1. मल्किट 997 डीलक्स (MALKIT 997 DELUXE)</h4>
+              <p class="text-xs sm:text-sm text-slate-700 mt-1">6 सिलेंडर इंजन (74/133/140 HP), 1975 किग्रा ग्रेन टैंक, AC केबिन विकल्प उपलब्ध।</p>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-3.5">
+              <h4 class="text-sm sm:text-base font-extrabold text-farmDark">2. मल्किट 997 मेज (MALKIT 997 MAIZE)</h4>
+              <p class="text-xs sm:text-sm text-slate-700 mt-1">मक्का कटाई के लिए विशेष हेडर व मजबूत ब्लेड सिस्टम, 1975 किग्रा ग्रेन टैंक।</p>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-3.5">
+              <h4 class="text-sm sm:text-base font-extrabold text-farmDark">3. मल्किट 897 ग्रेन पावर (स्ट्रॉ बॉक्स सहित)</h4>
+              <p class="text-xs sm:text-sm text-slate-700 mt-1">133/140 HP टर्बो इंजन, भूसा स्टोरेज बॉक्स और हाइड्रोलिक कटर बार।</p>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-3.5">
+              <h4 class="text-sm sm:text-base font-extrabold text-farmDark">4. मल्किट 897 डीलक्स व 897 कॉम्पैक्ट</h4>
+              <p class="text-xs sm:text-sm text-slate-700 mt-1">बड़े और छोटे खेतों के लिए उपयुक्त मिनी व स्टैंडर्ड सेल्फ-प्रोपेल्ड हार्वेस्टर।</p>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-3.5">
+              <h4 class="text-sm sm:text-base font-extrabold text-farmDark">5. मल्किट 997 SCS, फॉरेज क्रूज़र व चैंपियन (ट्रैक)</h4>
+              <p class="text-xs sm:text-sm text-slate-700 mt-1">स्ट्रॉ कलेक्टर सिस्टम (160 HP), साइलेज कटर (225 HP) और ट्रैक कंबाइन (76 HP) उपलब्ध।</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 pt-0">
+          <div class="rounded-2xl bg-amber-50 border border-amber-300 p-3.5 text-center space-y-2.5">
+            <p class="text-xs sm:text-sm font-bold text-slate-800">
+              सभी मॉडल्स की पूरी जानकारी व कीमत के लिए संपर्क करें:
+            </p>
+            <div class="flex flex-wrap gap-2 justify-center">
+              <a href="tel:+919411250972" class="bg-farmDark hover:bg-emerald-900 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                कॉल करें: 9411250972
+              </a>
+              <a href="https://wa.me/919411250972?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20Malkit%20%E0%A4%95%E0%A4%82%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%80%E0%A4%AE%E0%A4%A4%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+                 target="_blank"
+                 class="bg-farmBright hover:bg-green-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                व्हाट्सऐप पर संपर्क करें
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- कॉलम 3: अश्व शक्ति रोटावेटर -->
+      <div class="bg-white rounded-3xl border-2 border-emerald-300 shadow-lg overflow-hidden flex flex-col justify-between">
+        <div>
+          <div class="bg-gradient-to-r from-farmDeep to-farmMain text-white p-5">
+            <span class="text-xs font-bold bg-black/25 px-3 py-1 rounded-full text-lime-200">कॉलम 3 • रोटावेटर</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold mt-2">अश्व शक्ति (Ashwa Shakti)</h3>
+            <p class="text-xs text-emerald-100 mt-1">सुपर प्लस रोटावेटर (SUPER PLUS ROTAVATOR)</p>
+          </div>
+
+          <div class="p-5 space-y-4">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4 space-y-2.5">
+              <h4 class="text-base font-extrabold text-farmDark">मुख्य विशेषताएं:</h4>
+              <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc list-inside">
+                <li><strong>उच्च गुणवत्ता:</strong> आधुनिक तकनीक से बना अत्यधिक मजबूत कृषि यंत्र।</li>
+                <li><strong>हर मिट्टी के लिए उपयुक्त:</strong> मध्यम और कड़क मिट्टी में शानदार जुताई।</li>
+                <li><strong>डिज़ाइन:</strong> लाइट और स्मार्ट दोनों रोटावेटर की विशेषताओं के साथ।</li>
+                <li><strong>ब्लेड विकल्प:</strong> मजबूत <strong>"J" टाइप ब्लेड्स</strong> में भी उपलब्ध।</li>
+                <li><strong>बचत व लाभ:</strong> समय और डीजल की बचत, जिससे किसान की आमदनी ज्यादा।</li>
+                <li><strong>सभी साइज उपलब्ध:</strong> आपके ट्रैक्टर की HP के अनुसार सभी मॉडल उपलब्ध।</li>
+              </ul>
+            </div>
+
+            <div class="rounded-2xl bg-emerald-900 text-white p-4 text-center">
+              <p class="text-xs sm:text-sm font-bold text-lime-300">
+                "अश्वशक्ति का साथ, किसान का विकास... किसान का विकास, भारत देश का विकास..."
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 pt-0">
+          <div class="rounded-2xl bg-amber-50 border border-amber-300 p-3.5 text-center space-y-2.5">
+            <p class="text-xs sm:text-sm font-bold text-slate-800">
+              साइज, HP क्षमता और कीमत जानने के लिए संपर्क करें:
+            </p>
+            <div class="flex flex-wrap gap-2 justify-center">
+              <a href="tel:+919411250972" class="bg-farmDark hover:bg-emerald-900 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                कॉल करें: 9411250972
+              </a>
+              <a href="https://wa.me/919411250972?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%85%E0%A4%B6%E0%A5%8D%E0%A4%B5%20%E0%A4%B6%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%20%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A4%BE%E0%A4%B5%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%95%E0%A5%80%E0%A4%AE%E0%A4%A4%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+                 target="_blank"
+                 class="bg-farmBright hover:bg-green-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition">
+                व्हाट्सऐप पर संपर्क करें
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- शोरूम और डिलीवरी फोटो गैलरी -->
+  <section id="gallery" class="py-14 bg-white border-t border-emerald-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <span class="text-xs font-extrabold text-farmMain bg-emerald-100 border border-emerald-200 px-3 py-1 rounded-full">शोरूम व डिलीवरी की झलकियां</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-farmDark mt-2">शोरूम और खुशहाल किसान (फोटो गैलरी)</h2>
+          <p class="text-slate-700 text-sm sm:text-base mt-1">M/S MC यादव ट्रैक्टर्स, भोगांव (मैनपुरी) से ट्रैक्टर डिलीवरी और शोरूम की तस्वीरें।</p>
+        </div>
+        <a href="https://wa.me/919411250972?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20MC%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%B8%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20%E0%A4%A8%E0%A4%AF%E0%A4%BE%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0%20%E0%A4%AC%E0%A5%81%E0%A4%95%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+           target="_blank"
+           class="inline-flex items-center justify-center gap-2 bg-farmBright hover:bg-green-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm shadow transition">
+          <span>बुकिंग के लिए संपर्क करें</span>
+        </a>
+      </div>
+
+      <div id="photo-gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- सीधी पूछताछ सेक्शन -->
+  <section id="enquiry" class="py-16 bg-farmDark text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold text-lime-300 bg-white/10 px-3 py-1 rounded-full">सीधा संपर्क</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold mt-2">संपर्क करें व पूछताछ भेजें</h2>
+        <p class="text-emerald-100 text-sm sm:text-base mt-2">
+          नीचे अपनी जानकारी भरें — क्लिक करते ही आपका संदेश सीधे डीलर <strong>श्री सत्यपाल सिंह (+91 9411250972)</strong> के व्हाट्सऐप पर पहुँच जाएगा।
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 bg-emerald-950/85 border border-emerald-700/70 rounded-3xl p-6 sm:p-8 shadow-2xl">
+        <div class="lg:col-span-5 space-y-5 border-b lg:border-b-0 lg:border-r border-emerald-800 pb-6 lg:pb-0 lg:pr-6">
+          <div>
+            <h3 class="text-xl font-extrabold text-white">M/S MC यादव ट्रैक्टर्स</h3>
+            <p class="text-lime-300 font-semibold text-sm mt-1">अधिकृत डीलर: ACE ट्रैक्टर्स</p>
+          </div>
+
+          <div class="space-y-3 text-sm text-emerald-100">
+            <div class="bg-farmDark/90 border border-emerald-800/70 p-3.5 rounded-xl">
+              <p class="text-xs text-emerald-300">डीलर का नाम</p>
+              <p class="font-bold text-white text-base">श्री सत्यपाल सिंह (Mr. Satyapal Singh)</p>
+            </div>
+            <div class="bg-farmDark/90 border border-emerald-800/70 p-3.5 rounded-xl">
+              <p class="text-xs text-emerald-300">मोबाइल / व्हाट्सऐप नंबर</p>
+              <a href="tel:+919411250972" class="font-bold text-lime-300 text-base hover:underline">+91 9411250972</a>
+            </div>
+            <div class="bg-farmDark/90 border border-emerald-800/70 p-3.5 rounded-xl">
+              <p class="text-xs text-emerald-300">शोरूम का पता</p>
+              <p class="font-semibold text-white">एन.डी. कॉलेज के सामने, जी.टी. रोड, भोगांव, मैनपुरी</p>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919411250972?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%20%E0%A4%9C%E0%A5%80%2C%20%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87%20MC%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5%20%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%B8%20%E0%A4%B8%E0%A5%87%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+             target="_blank"
+             class="w-full inline-flex items-center justify-center gap-2 bg-farmBright hover:bg-green-600 text-white font-bold py-3 px-4 rounded-xl transition text-sm">
+            <span>सीधे डीलर से व्हाट्सऐप पर बात करें</span>
+          </a>
+        </div>
+
+        <form id="whatsappForm" class="lg:col-span-7 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-emerald-100 mb-1.5">आपका नाम *</label>
+              <input type="text" id="custName" required placeholder="अपना पूरा नाम लिखें"
+                     class="w-full rounded-xl bg-farmDark border border-emerald-700 px-4 py-3 text-sm text-white placeholder-emerald-400/60 focus:border-lime-400 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-emerald-100 mb-1.5">मोबाइल नंबर *</label>
+              <input type="tel" id="custPhone" required placeholder="10 अंकों का मोबाइल नंबर"
+                     class="w-full rounded-xl bg-farmDark border border-emerald-700 px-4 py-3 text-sm text-white placeholder-emerald-400/60 focus:border-lime-400 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-emerald-100 mb-1.5">गाँव / शहर *</label>
+              <input type="text" id="custVillage" required placeholder="जैसे: भोगांव, मैनपुरी"
+                     class="w-full rounded-xl bg-farmDark border border-emerald-700 px-4 py-3 text-sm text-white placeholder-emerald-400/60 focus:border-lime-400 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-emerald-100 mb-1.5">किस उत्पाद की जानकारी चाहिए? *</label>
+              <select id="custProduct" required
+                      class="w-full rounded-xl bg-farmDark border border-emerald-700 px-4 py-3 text-sm text-white focus:border-lime-400 focus:outline-none">
+                <option value="ACE ट्रैक्टर - वीर 20 (VEER 20)">ACE ट्रैक्टर - वीर 20 (VEER 20)</option>
+                <option value="ACE ट्रैक्टर - चेतक DI 65 (50 HP)">ACE ट्रैक्टर - चेतक DI 65 (50 HP)</option>
+                <option value="ACE ट्रैक्टर - DI-550 NG (50 HP)">ACE ट्रैक्टर - DI-550 NG (50 HP)</option>
+                <option value="मल्किट कंबाइन हार्वेस्टर (MALKIT Harvester)">मल्किट कंबाइन हार्वेस्टर</option>
+                <option value="अश्व शक्ति सुपर प्लस रोटावेटर">अश्व शक्ति सुपर प्लस रोटावेटर</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-emerald-100 mb-1.5">आपका संदेश</label>
+            <textarea id="custMsg" rows="3" placeholder="कीमत, मॉडल या डेमो के बारे में लिखें..."
+                      class="w-full rounded-xl bg-farmDark border border-emerald-700 px-4 py-3 text-sm text-white placeholder-emerald-400/60 focus:border-lime-400 focus:outline-none"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full bg-farmBright hover:bg-green-600 text-white font-extrabold py-3.5 px-6 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+            <span>व्हाट्सऐप पर पूछताछ भेजें (+91 9411250972)</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- फुटर -->
+  <footer class="bg-emerald-950 text-emerald-200/80 py-8 text-center text-xs sm:text-sm border-t border-emerald-900">
+    <div class="max-w-7xl mx-auto px-4 space-y-1">
+      <p class="text-white font-bold text-base">M/S MC यादव ट्रैक्टर्स (M/S MC YADAV TRACTORS)</p>
+      <p>डीलर: श्री सत्यपाल सिंह | मोबाइल: +91 9411250972</p>
+      <p>एन.डी. कॉलेज के सामने, जी.टी. रोड, भोगांव, मैनपुरी</p>
+    </div>
+  </footer>
+
+  <!-- फोटो ज़ूम करने के लिए लाइटबॉक्स -->
+  <div id="photoModal" class="fixed inset-0 z-50 hidden bg-black/90 flex items-center justify-center p-4" onclick="closePhotoModal()">
+    <div class="relative max-w-4xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closePhotoModal()" class="absolute -top-10 right-0 text-white text-3xl font-bold hover:text-amber-400">&times;</button>
+      <img id="lightboxImg" src="" alt="शोरूम फोटो" class="w-full max-h-[80vh] object-contain rounded-xl shadow-2xl bg-slate-900" />
+      <p id="lightboxCaption" class="text-white text-center text-sm font-semibold mt-3"></p>
+    </div>
+  </div>
+
+  <script>
+    const DEALER_PHONE = "919411250972";
+
+    // शोरूम और डिलीवरी की तस्वीरें
+    const galleryPhotos = [
+      {
+        img: "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=1000&q=80",
+        caption: "M/S MC यादव ट्रैक्टर्स शोरूम — जी.टी. रोड, भोगांव, मैनपुरी"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1500937359358-905598476fbb?auto=format&fit=crop&w=1000&q=80",
+        caption: "ACE ट्रैक्टर डिलीवरी समारोह — खुशहाल किसान परिवार"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1000&q=80",
+        caption: "M/S MC यादव ट्रैक्टर्स शोरूम पर नए ट्रैक्टर की डिलीवरी"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1000&q=80",
+        caption: "शोरूम पर ट्रैक्टर चाबी और उपहार वितरण"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=80",
+        caption: "त्योहारों की खुशियां मनाएं ACE ट्रैक्टर के साथ"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=1000&q=80",
+        caption: "नए ACE ट्रैक्टर की डिलीवरी के साथ किसान भाई"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=1000&q=80",
+        caption: "शोरूम पर ट्रैक्टर चाबी और उपहार वितरण"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=1000&q=80",
+        caption: "शाम के समय नए ACE ट्रैक्टर की शुभ डिलीवरी"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1000&q=80",
+        caption: "ग्राहक संतुष्टि और भरोसेमंद डिलीवरी — भोगांव मैनपुरी"
+      },
+      {
+        img: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
+        caption: "शोरूम पर उपलब्ध कृषि यंत्रों व ट्रैक्टरों की विशाल रेंज"
+      }
+    ];
+
+    function setHeroImage() {
+      const heroImg = document.getElementById("heroImg");
+      if (heroImg && galleryPhotos.length > 0) {
+        heroImg.src = galleryPhotos[0].img;
+      }
+    }
+
+    function renderGallery() {
+      const container = document.getElementById("photo-gallery");
+      if (!container) return;
+      container.innerHTML = galleryPhotos.map((p, idx) => `
+        <div class="group bg-white rounded-2xl overflow-hidden border border-emerald-200 shadow-sm hover:shadow-lg transition">
+          <div class="relative aspect-[4/3] bg-emerald-50 overflow-hidden cursor-pointer" onclick="openPhotoModal(${idx})">
+            <img src="${p.img}" alt="${p.caption}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            <span class="absolute top-2.5 left-2.5 bg-farmDark/85 text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">
+              #${idx + 1} • बड़ा करें
+            </span>
+          </div>
+          <div class="p-3.5 flex items-center justify-between gap-2">
+            <p class="text-xs sm:text-sm font-semibold text-slate-800">${p.caption}</p>
+            <a href="https://wa.me/${DEALER_PHONE}?text=${encodeURIComponent('नमस्ते MC यादव ट्रैक्टर्स, मुझे ट्रैक्टर की जानकारी चाहिए।')}" target="_blank"
+               class="shrink-0 bg-farmBright hover:bg-green-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+              पूछें
+            </a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openPhotoModal(idx) {
+      const photo = galleryPhotos[idx];
+      if (!photo) return;
+      document.getElementById("lightboxImg").src = photo.img;
+      document.getElementById("lightboxCaption").textContent = photo.caption;
+      document.getElementById("photoModal").classList.remove("hidden");
+    }
+
+    function closePhotoModal() {
+      document.getElementById("photoModal").classList.add("hidden");
+    }
+
+    document.getElementById("whatsappForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const village = document.getElementById("custVillage").value.trim();
+      const product = document.getElementById("custProduct").value;
+      const msg = document.getElementById("custMsg").value.trim();
+
+      const fullMessage =
+        `*नई पूछताछ — M/S MC यादव ट्रैक्टर्स*\n` +
+        ` *नाम:* ${name}\n` +
+        ` *मोबाइल:* ${phone}\n` +
+        ` *गाँव/शहर:* ${village}\n` +
+        ` *उत्पाद:* ${product}\n` +
+        (msg ? ` *संदेश:* ${msg}` : "");
+
+      window.open(`https://wa.me/${DEALER_PHONE}?text=${encodeURIComponent(fullMessage)}`, "_blank");
+    });
+
+    setHeroImage();
+    renderGallery();
+  </script>
+</body>
+</html>
